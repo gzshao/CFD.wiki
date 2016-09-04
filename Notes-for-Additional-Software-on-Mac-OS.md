@@ -1,4 +1,3 @@
-# Notes for Additional Software on Mac OS
 * Xcode and Xcode command line tools
 * gcc and gfortran
 * lapack and atlas
