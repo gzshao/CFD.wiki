@@ -1,3 +1,5 @@
+Most problems encountered in installing new softwares on Mac are caused by missing dependencies. Always check the Makefile, installation guide and readme for dependencies that are required.
+
 * Xcode and Xcode command line tools
 * gcc and gfortran
 * lapack and atlas
