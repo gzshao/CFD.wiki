@@ -46,7 +46,7 @@ Then type in the two commands in terminal
 
 then move `liblapack.a`, `librefblas.a` and `libtmglib.a` to `/usr/local/lib`, equivalent to `make install`. The command in terminal is
 
-`sudo cp liblapack.a to /usr/local/lib/`
+`sudo cp liblapack.a /usr/local/lib/`
 
 
 
