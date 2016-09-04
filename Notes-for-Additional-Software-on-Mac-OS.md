@@ -65,6 +65,9 @@ will install python3
 
 to install PyVisa, setuptools, ez_setup, xlswriter
 
+
+
+`gfortran` is usually installed in `/usr/local/bin`
 A useful link
 
 >https://github.com/jonathansick/dotfiles/wiki/Notes-for-Mac-OS-X
