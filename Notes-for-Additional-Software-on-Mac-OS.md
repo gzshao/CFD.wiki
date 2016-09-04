@@ -5,7 +5,7 @@ Most problems encountered in installing new softwares on Mac are caused by missi
 * lapack and atlas
 * Homebrew
 * brew install python anaconda, python 3.5
-* pip install matplotlib, numpy, scipy, visa, fipy
+* pip install matplotlib, numpy, scipy, xlswriter, pyvisa, fipy
 
 ***
 # Xcode and Xcode command line tools
