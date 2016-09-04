@@ -1,0 +1,73 @@
+# Notes for Additional Software on Mac OS
+* Xcode and Xcode command line tools
+* gcc and gfortran
+* lapack and atlas
+* Homebrew
+* brew install python anaconda, python 3.5
+* pip install matplotlib, numpy, scipy, visa, fipy
+
+***
+# Xcode and Xcode command line tools
+`xcode-select -p`
+
+to check if Xcode is already installed. If it looks like this
+
+`/Applications/Xcode.app/Contents/Developer`
+
+that means it's already there. Otherwise download it from Appstore.
+
+`xcode-select --install`
+to install command line tools so that you can use commands such as `make` and `gcc`
+
+
+
+
+
+# Install gfortran
+The installer can be downloaded here
+`https://gcc.gnu.org/wiki/GFortranBinaries`
+
+
+
+
+
+# Install Homebrew
+`ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)`
+
+
+
+
+
+# Install lapack
+Make sure gfortran is installed. Download lapack from 
+`http://www.netlib.org/lapack/`
+Then type in the two commands in terminal
+`make blas`
+`make`
+
+
+
+
+# Install python anaconda and python3
+`brew install python`
+
+will install python anaconda. I found this would work more smoothly with many scientific applications such as data collection with `visa` and simulation with `fipy`
+
+`brew install python3`
+
+will install python3
+
+
+
+
+# Install python modules
+
+`pip install module_name`
+
+to install PyVisa, setuptools, ez_setup, xlswriter
+
+A useful link
+
+>https://github.com/jonathansick/dotfiles/wiki/Notes-for-Mac-OS-X
+
+
