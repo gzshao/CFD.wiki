@@ -28,6 +28,16 @@ to install command line tools so that you can use commands such as `make` and `g
 The installer can be downloaded here
 `https://gcc.gnu.org/wiki/GFortranBinaries`
 
+or 
+`brew install gcc`
+
+the `gcc` and `gfortran` executable will appear in `/usr/local/Cellar/gcc/bin`
+
+`cd /usr/local/bin` changes the working directory
+
+`ln -s /usr/local/Cellar/gcc/bin/gcc-6 gcc-6` will create gcc-6 file in the `cd /usr/local/bin` directory
+
+
 
 
 
