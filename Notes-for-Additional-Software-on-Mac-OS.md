@@ -52,6 +52,8 @@ the `gcc` and `gfortran` executable will appear in `/usr/local/Cellar/gcc/bin`
 # Install lapack
 Make sure gfortran is installed. Download lapack from 
 `http://www.netlib.org/lapack/`
+
+specify the gfortran compiler such as `gfortran = /usr/local/bin/gfortran`
 Then type in the two commands in terminal
 `make blas`
 `make`
