@@ -65,6 +65,31 @@ then move `liblapack.a`, `librefblas.a` and `libtmglib.a` to `/usr/local/lib`, e
 
 
 
+# Install Atlas
+Download Atlas from `https://sourceforge.net/projects/math-atlas/files/`
+
+unzip the file. You will get a folder named `ATLAS`. Follow the instructions on `http://math-atlas.sourceforge.net/atlas_install/atlas_install.html`, the **ATLAS Installation Guide**.
+
+`cd ATLAS
+make BLDdir
+cd BLDdir
+../configure -b 64 --prefix=/Users/GS/Downloads/ATLAS --with-netlib-lapack-tarfile=/Users/GS/Downloads/lapack-3.6.1.tgz
+`
+
+where `-b 64` flag is for 64 bit. `--prefix` flag defines the source dir and `--with-netlib-lapack-tarfile` defines the lapack `.tgz` file.
+
+first time compile may give fatal error, second time try add and delete another flag `-D c`, this may clear the problem. If not, you will have to look into the flags. Afterwards, do the following
+`make build
+make check
+make ptcheck
+make time
+make install
+`
+
+
+
+
+
 # Install python anaconda and python3
 `brew install python`
 
