@@ -2,7 +2,7 @@ I found most problems encountered in installing new softwares on Mac are caused 
 
 * Xcode and Xcode command line tools
 * gcc and gfortran
-* lapack and atlas
+* lapack and atlas (Download lapack and atlas, atlas will configure lapack and atlas to install both)
 * Homebrew
 * brew install python anaconda, python 3.5
 * pip install matplotlib, numpy, scipy, xlswriter, pyvisa, fipy
